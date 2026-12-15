@@ -4,3 +4,13 @@
 .figural-art{margin:18px 0 20px;padding:14px;background:#f8fafc;border:1px solid #dbe3ee;border-radius:14px;overflow:hidden}
 .figural-art svg{display:block;width:100%;height:auto;max-height:230px}
 @media(max-width:600px){.figural-art{padding:8px;margin:14px 0}.figural-art svg{min-width:520px;max-height:190px}.figural-art{overflow-x:auto}}
+
+/* Tampilan visual figural yang selalu terlihat dan responsif */
+.visual-preview{margin:22px 0;padding:18px;border:1px solid #cbd9e6;border-radius:14px;background:#f5f9fc}
+.visual-preview h3{margin:0 0 5px}
+.visual-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+.visual-grid>div{background:#fff;border:1px solid #dbe4ec;border-radius:12px;padding:12px;min-width:0}
+.figural-art{width:100%;min-width:0;overflow:hidden}
+.figural-art svg{width:100%;height:auto;min-width:0;max-height:none}
+@media(min-width:900px){.visual-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.figural-art{padding:6px}.figural-art svg{width:100%;min-width:0;max-height:none}}
