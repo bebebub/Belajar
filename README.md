@@ -1,41 +1,28 @@
-# Jakarta CAT Preparation — Revisi Materi
+# Jakarta CAT Preparation
 
-Aplikasi web statis responsif untuk persiapan seleksi Senior Assistant Professional Staff – Biro Pemerintahan Setda Provinsi DKI Jakarta.
+Aplikasi web statis untuk belajar dan latihan seleksi Senior Assistant Professional Staff – Biro Pemerintahan DKI Jakarta.
+
+## Cara menjalankan
+Buka `index.html` di browser atau unggah semua file dalam folder ini ke root branch `main` repository GitHub, lalu aktifkan GitHub Pages dari `main` / `(root)`.
 
 ## Fitur
-- Masuk menggunakan nama saja (tanpa akun/password).
-- Modul belajar 3 kategori: TIU, Program/Kebijakan Pemda DKI Jakarta, dan Pengelolaan Pengaduan Masyarakat.
-- Ringkasan materi bertopik, strategi cepat, contoh soal, kunci dan pembahasan.
-- Bank soal latihan: 25 TIU, 20 kebijakan Pemda, dan 30 pengaduan (75 soal buatan untuk latihan).
-- Simulasi CAT 50 soal acak: 17 TIU, 17 kebijakan, 16 pengaduan.
-- Nilai 2 poin per jawaban benar; nilai maksimal simulasi 100.
-- Nilai keseluruhan, nilai per kategori, navigasi soal, penanda soal, review dan pembahasan.
-- Riwayat setiap sesi dan latihan ulang dengan kombinasi acak.
-- Layout responsif untuk desktop, tablet, dan HP.
+- Masuk cukup dengan nama.
+- Materi belajar tiga kategori dan persiapan wawancara.
+- Modul TIU diperluas dengan 10 jenis kemampuan TIU CPNS 2026 sebagai bahan pengayaan.
+- Contoh soal, kunci, dan pembahasan.
+- Simulasi 50 soal: 17 TIU, 17 kebijakan Pemda, 16 pengelolaan pengaduan.
+- Setiap jawaban benar bernilai 2 poin.
+- Soal diacak dari bank soal, navigasi nomor, penanda soal, hasil per kategori, review, dan riwayat.
+- Tampilan responsif untuk desktop dan HP.
 
-## Menjalankan lokal
-Buka `index.html` langsung di browser atau jalankan server statis:
+## Catatan
+Materi CPNS 2026 merupakan pengayaan TIU, bukan klaim bahwa tes seleksi DKI menggunakan kisi-kisi CPNS secara persis. Bank soal adalah soal latihan buatan, bukan soal resmi/bocoran. Riwayat tersimpan di Local Storage browser/perangkat, belum tersinkron antarperangkat.
 
-```bash
-python -m http.server 8000
-```
 
-Lalu buka `http://localhost:8000`.
-
-## Deploy ke GitHub Pages
-1. Buat repository GitHub baru.
-2. Unggah `index.html`, `styles.css`, `app.js`, dan file dokumentasi ini ke root repository.
-3. Buka **Settings → Pages**.
-4. Pada **Build and deployment**, pilih **Deploy from a branch**.
-5. Pilih branch `main` dan folder `/ (root)`, lalu Save.
-
-## Penyimpanan dan privasi
-Nama dan riwayat tes disimpan melalui `localStorage` browser. Tidak ada password atau data yang dikirim ke server. Riwayat hanya tersedia pada browser/perangkat yang sama; data dapat hilang jika pengguna menghapus data situs/browser. GitHub Pages adalah hosting statis, bukan server database. Untuk sinkronisasi lintas perangkat dan penyimpanan terpusat, integrasikan Supabase/Firebase dan kebijakan privasi yang sesuai.
-
-## Catatan akademik penting
-- Bank soal adalah soal latihan yang disusun untuk pembelajaran, bukan soal resmi, bocoran, atau prediksi pasti soal seleksi.
-- Dokumen pengumuman yang tersedia tidak menetapkan jumlah soal maupun komposisi kategori. Pembagian 17/17/16 merupakan pengaturan simulasi aplikasi, bukan klaim format ujian resmi.
-- Dokumen yang diunggah tidak menyediakan modul TIU khusus. Materi TIU dalam aplikasi merupakan materi latihan umum (verbal, numerik, deret, dan logika).
-- Materi kebijakan dirangkum terutama dari Pergub 57 Tahun 2022 dan Lampiran I tentang organisasi/tata kerja, khususnya Sekretariat Daerah dan Biro Pemerintahan. Dokumen RPJMD/visi-misi/program prioritas kepala daerah tidak termasuk berkas yang terbaca, sehingga aplikasi tidak mengarang target atau program spesifik.
-- Materi pengaduan merujuk pada UU 25/2009, Permendagri 8/2023, Pergub DKI 49/2024, Kepgub 487/2025, serta Kepsekda 175/2025. Tenggat CRM ditandai sebagai ketentuan pedoman teknis 2025 dan harus dibaca sesuai konteks fitur/prosesnya.
-- Sebelum tes, cocokkan kembali regulasi dan pedoman dengan naskah resmi terbaru/JDIH karena aturan dapat diubah.
+## Peningkatan visual TIU figural
+- Soal serial arah panah dengan ilustrasi visual.
+- Soal pola jumlah bentuk.
+- Soal analogi perubahan bentuk terisi/kosong.
+- Soal penalaran matriks dengan titik.
+- Ilustrasi muncul di modul belajar, saat tes, dan saat meninjau jawaban.
+- Gambar dibuat sebagai SVG di dalam aplikasi sehingga tidak perlu file gambar eksternal dan tetap tajam pada layar HP maupun desktop.
